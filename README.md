@@ -22,7 +22,7 @@ Monte Carlo fantasy season simulator that is bit-for-bit reproducible no matter 
 `Java 17` `Maven` `JUnit 5`
 4.3M simulated seasons/sec at 5.1x scaling on 8 threads. Tests assert cross-thread determinism to exactly `0.0`, not "close enough".
 
-### [Fantasy Football Toolkit](https://github.com/ckwame-jpg/fantasy-tool) · [live demo](https://fantasy-tool.vercel.app)
+### [Fantasy Football Toolkit](https://github.com/ckwame-jpg/fantasy-tool) · [live demo](https://fantasy-tool-chris-prempehs-projects.vercel.app)
 A full fantasy football platform, not a toy. Mock draftboard with ADP tiers, VORP-based trade analyzer, waiver-wire rankings, weekly lineup optimizer, matchups, projections and league sync, for 15 feature areas in total.
 
 `Next.js 15` `React 19` `TypeScript` `FastAPI` `Tailwind`
